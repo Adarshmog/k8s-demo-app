@@ -12,3 +12,20 @@ This repo contains simple Kubernetes manifests for deploying a demo app.
    ```bash
    minikube start
 
+2. Apply the manifests:
+
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+
+3. check resources:
+
+kubectl get pods
+kubectl get svc
+
+4. Acess the app:
+
+minikube service demo-app-service
+
+This will open the app in your browser.
+
+
